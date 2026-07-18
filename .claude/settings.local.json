@@ -1,0 +1,13 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash",
+      "Edit",
+      "Read",
+      "Write",
+      "WebSearch",
+      "WebFetch(domain:restaurant-guru.in)",
+      "WebFetch(domain:magicpin.in)"
+    ]
+  }
+}
